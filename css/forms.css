@@ -1,0 +1,47 @@
+.tracker-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  max-width: 600px;
+  margin: 2rem 0;
+}
+
+.tracker-result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #f1f5f9;
+  border-radius: 0.75rem;
+}
+
+.status-success {
+  color: #166534;
+  background: #dcfce7;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.status-pending {
+  color: #854d0e;
+  background: #fef9c3;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-top: 1rem;
+}
+
+.about-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-top: 1.5rem;
+}
+
+.contact-info {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #f1f5f9;
+  border-radius: 1rem;
+}
